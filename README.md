@@ -1,5 +1,10 @@
 # News Headline Analysis
 
+> GitHub preview unavailable for large notebooks — click below to view the full notebook online.
+
+&nbsp;
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/14Q7TOdXqSCovN4_Pc79ussQeCX12lu0b)
+
 An NLP-based machine learning project to classify 200K+ real-world news headlines into 11 meaningful topic categories using unsupervised clustering and supervised classification techniques, achieving 80% accuracy and F1-score of 0.76.
 
 ---
