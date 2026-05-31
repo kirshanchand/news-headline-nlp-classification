@@ -1,4 +1,4 @@
-# News Headline NLP Classification
+# News Headline Analysis
 
 An NLP-based machine learning project to classify 200K+ real-world news headlines into 11 meaningful topic categories using unsupervised clustering and supervised classification techniques, achieving 80% accuracy and F1-score of 0.76.
 
