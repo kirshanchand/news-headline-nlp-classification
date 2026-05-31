@@ -48,9 +48,9 @@ An NLP-based machine learning project to classify 200K+ real-world news headline
 ## Project Structure
 
 ```
-news-headline-nlp-classification/
+news-headline-analysis/
 ├── README.md
-├── news_headline_classification.ipynb
+├── news_headline_analysis.ipynb
 ├── data/
 │   └── headlines.csv
 └── visuals/
